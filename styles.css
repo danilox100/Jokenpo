@@ -1,0 +1,99 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Orbitron", sans-serif;
+}
+
+body {
+    background: url('assets/img.jpg');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    background-color: rgb(255, 253, 253);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+}
+
+button {
+    padding: 10px;
+    font-size: 50px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: opacity 0.5s, ease-in-out;
+}
+
+.buttons {
+    margin: 30px 0;
+    display: flex;
+    gap: 40px;
+
+}
+
+button:hover {
+    opacity: 0.7;
+}
+
+#rock {
+    background-color: rgb(130, 16, 236);
+
+}
+
+#paper {
+    background-color: rgb(34, 247, 6);
+    
+}
+
+#scissors {
+    background-color: rgb(6, 151, 248);
+    
+}
+
+p {
+    font-weight: bold;
+    margin-bottom: 10px;
+  
+}
+
+.your-score span {
+    color: rgb(12, 94, 201);
+}
+
+.machine-score span {
+    color: red;
+}
+
+.hidden {
+    display: none;
+}
+
+.subtitle {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+#restart {
+    font-size: 18px;
+    padding: 12px 24px;
+    margin-top: 10px;
+    background-color: #222;
+    color: #fff;
+}
+
+.buttons.disabled button {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.result.champion {
+    font-size: 24px;
+}

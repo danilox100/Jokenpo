@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&family=Orbitron:wght@400..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <title>JokenPô</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>JokenPô</h1>
+        <p class="subtitle">Melhor de 5: quem chegar a 3 vitórias vence!</p>
+
+        <div class="buttons">
+            <button id="rock" onclick="playHuman('rock')" aria-label="Pedra">&#x1F44A;</button>
+            <button id="paper" onclick="playHuman('paper')" aria-label="Papel">&#x1F590;</button>
+            <button id="scissors" onclick="playHuman('scissors')" aria-label="Tesoura">&#x270C;</button>
+        </div>
+
+        <p class="result"></p>
+        <p class="your-score">Sua pontuação: <span id="human-score">0</span></p>
+        <p class="machine-score">Pontuação do oponente: <span id="machine-score">0</span></p>
+
+        <button id="restart" class="hidden" onclick="restartGame()">Jogar de novo</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+<script src="script.js"></script>
+
+</html>
